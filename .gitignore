@@ -1,0 +1,2 @@
+# El respaldo se descarga de Releases: pesa demasiado para guardarlo en git
+*.dump
